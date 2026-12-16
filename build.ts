@@ -325,7 +325,7 @@ function buildHtml(packages: Package[], css: string, builtAt: string, trackingSc
     const updated = p.a ? \`<span>Updated \${p.a.slice(0,10)}</span>\` : '';
     return \`<div class="package-card">
       <div class="package-header">
-        <a class="package-name" href="\${esc(p.u)}" target="_blank" rel="noopener">\${esc(p.n)}</a>
+        <a class="package-name" href="\${esc(p.u)}">\${esc(p.n)}</a>
         \${version ? \`<span class="package-score">\${version}</span>\` : ''}
       </div>
       <div class="package-description">\${esc(p.d || '')}</div>
